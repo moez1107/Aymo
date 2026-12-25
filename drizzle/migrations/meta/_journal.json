@@ -1,0 +1,97 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1789112725528,
+      "tag": "0000_services_hero_media",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1789373181280,
+      "tag": "0001_create_staff_portal",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1789557896763,
+      "tag": "0002_am_enterprise_departments_chat",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1791193377529,
+      "tag": "0003_project_connections",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1791356683311,
+      "tag": "0004_client_profile_advanced",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1791987427135,
+      "tag": "0005_visitor_analytics_and_portal_client_fn",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1794849961533,
+      "tag": "0006_validate_public_form_submissions",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797796260271,
+      "tag": "0007_restrict_presence_and_storage_reads",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797867710455,
+      "tag": "0008_tighten_portal_and_public_data_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797867838265,
+      "tag": "0009_secure_private_media_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1797867883807,
+      "tag": "0010_qualify_private_media_paths",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1797868071772,
+      "tag": "0011_gate_inactive_client_assignments",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1797868325688,
+      "tag": "0012_disable_portal_email_auto_link",
+      "breakpoints": true
+    }
+  ]
+}
