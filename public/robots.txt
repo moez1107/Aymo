@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Private portals, auth pages, and internal APIs must never be crawled or indexed
+Disallow: /admin
+Disallow: /admin/
+Disallow: /clients
+Disallow: /clients/
+Disallow: /staff
+Disallow: /staff/
+Disallow: /portal
+Disallow: /portal/
+Disallow: /manager
+Disallow: /manager/
+Disallow: /auth
+Disallow: /dev-auth
+Disallow: /gd-auth
+Disallow: /pm-auth
+Disallow: /seo-auth
+Disallow: /smm-auth
+Disallow: /api/
+
+Sitemap: https://aymo.digital/sitemap.xml
+Sitemap: https://aymo.digital/sitemap-images.xml

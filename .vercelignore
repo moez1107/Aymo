@@ -1,0 +1,12 @@
+.git
+.output
+.tanstack
+.nitro
+.lovable
+node_modules
+tests
+drizzle
+*.log
+*.zip
+.env
+.env.*

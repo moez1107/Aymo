@@ -1,0 +1,25 @@
+name: Nightly Google Drive Backup
+
+on:
+  schedule:
+    # 19:00 UTC = 12:00 AM PKT (Asia/Karachi)
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+
+jobs:
+  trigger-backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger AYMO nightly backup endpoint
+        env:
+          BACKUP_CRON_URL: ${{ secrets.BACKUP_CRON_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$BACKUP_CRON_URL" ] || [ -z "$CRON_SECRET" ]; then
+            echo "Set BACKUP_CRON_URL (e.g. https://aymo.digital/api/cron/backup) and CRON_SECRET in repository secrets."
+            exit 1
+          fi
+          curl --fail-with-body --silent --show-error \
+            -X POST \
+            -H "Authorization: Bearer ${CRON_SECRET}" \
+            "${BACKUP_CRON_URL}"
